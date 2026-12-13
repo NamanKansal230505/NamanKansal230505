@@ -13,7 +13,6 @@
 **now**
 - state estimation when GNSS is jammed or denied
 - natural-language rules over live video
-- contributing to ArduPilot · [AP_VisualOdom: add quality pre-arm check](https://github.com/ArduPilot/ardupilot/pull/35652)
 
 **log**
 - 2026 · E.ON Future Makers · finalist

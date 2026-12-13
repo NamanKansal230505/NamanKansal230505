@@ -1,19 +1,18 @@
 ```text
  naman kansal
- ──────────────────────────────────────────────────────
- role      founder, clether
- builds    autonomous systems for critical infrastructure
- sense     machine perception · sensor fusion · embedded systems
- nav       visual-inertial · GNSS optional
- fly       unmanned aerial platforms · ArduPilot · MAVLink
- decide    on-premise · human in the loop
- ──────────────────────────────────────────────────────
- state     DISARMED → ARMED → AUTO → RTL
+ ──────────────────────────────────────────────────
+ focus     autonomy · perception · state estimation
+ vision    detection · tracking · visual odometry
+ sim       Gazebo · SITL · software-in-the-loop
+ code      C++ · Python · TypeScript
+ runs on   edge · embedded · real-time
+ ──────────────────────────────────────────────────
+ loop      sense → estimate → decide → act
 ```
 
 **now**
-- building Clether
-- navigation for unmanned aerial platforms when GNSS is jammed or denied
+- state estimation when GNSS is jammed or denied
+- natural-language rules over live video
 - contributing to ArduPilot · [AP_VisualOdom: add quality pre-arm check](https://github.com/ArduPilot/ardupilot/pull/35652)
 
 **log**
